@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 
 import Header from '@/components/Header.jsx';
+import ClientsMarquee from '@/components/ClientsMarquee.jsx';
 import Footer from '@/components/Footer.jsx';
 import Breadcrumb from '@/components/Breadcrumb.jsx';
 import StatisticCard from '@/components/StatisticCard.jsx';
@@ -126,6 +127,8 @@ export default function AboutPage() {
             </div>
           </div>
         </section>
+
+        <ClientsMarquee />
 
         {/* SECTION 3 - MISSION, VISION & CORE VALUES */}
         <section className="section-spacing bg-[hsl(var(--light-gray))]">

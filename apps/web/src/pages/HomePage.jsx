@@ -12,6 +12,7 @@ import {
   AccordionTrigger,
 } from '@/components/ui/accordion';
 import Header from '@/components/Header.jsx';
+import ClientsMarquee from '@/components/ClientsMarquee.jsx';
 import Footer from '@/components/Footer.jsx';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp.jsx';
 import { generateMetaTags } from '@/utils/seo.js';
@@ -180,6 +181,8 @@ function HomePage() {
             </div>
           </div>
         </section>
+
+        <ClientsMarquee />
 
         {/* SECTION 2: TRUSTED INDUSTRIES */}
         <section className="section-spacing bg-[hsl(var(--light-gray))]">
