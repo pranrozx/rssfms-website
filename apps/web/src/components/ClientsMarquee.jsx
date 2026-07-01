@@ -16,21 +16,21 @@ export default function ClientsMarquee() {
   const logos = [...clients, ...clients];
 
   return (
-    <section className="py-10 bg-[hsl(var(--deep-navy))] text-center">
-      <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-white/50 inline-block mb-6">
+    <section className="py-10 bg-[#EEF2F7] border-y border-[hsl(var(--borders))] text-center">
+      <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[hsl(var(--dark-slate))]/50 inline-block mb-6">
         Our Trusted Clients
       </p>
 
       <div className="overflow-hidden relative">
         {/* Fade edges */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-28 z-10 bg-gradient-to-r from-[hsl(var(--deep-navy))] to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-28 z-10 bg-gradient-to-l from-[hsl(var(--deep-navy))] to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-28 z-10 bg-gradient-to-r from-[#EEF2F7] to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-28 z-10 bg-gradient-to-l from-[#EEF2F7] to-transparent" />
 
         <div className="flex w-max animate-marquee gap-20 items-center px-10">
           {logos.map((client, i) => (
             <div
               key={i}
-              className="flex items-center justify-center w-[216px] h-[96px] shrink-0 invert opacity-60 hover:opacity-100 transition-all duration-300"
+              className="flex items-center justify-center w-[216px] h-[96px] shrink-0 grayscale opacity-70 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
             >
               <img
                 src={client.src}
