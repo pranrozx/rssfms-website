@@ -225,7 +225,7 @@ function HomePage() {
                 initial={{ opacity: 0, x: -30 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}
                 className="relative rounded-[12px] overflow-hidden shadow-soft aspect-[4/5]"
               >
-                <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3Fl3uWCT0cSoSrdBfnnTQlH9mYj/hf_20260630_122356_e487982a-a600-4a32-bb1a-2a556f5bee76.png" alt="Professional facility management team illustration" className="w-full h-full object-cover" />
+                <img src="https://d8j0ntlcm91z4.cloudfront.net/user_3Fl3uWCT0cSoSrdBfnnTQlH9mYj/hf_20260701_065235_3eef8c4a-63dd-4072-8f6a-c5ecd7c17917.png" alt="Professional facility management team illustration" className="w-full h-full object-cover" />
               </motion.div>
               
               <div>
