@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"E:\\\\Rssfms\" && ls \"C:\\\\Users\\\\praneeth.k\\\\Downloads\\\\\" | grep horizons)",
+      "Bash(cd /d \"E:\\\\Rssfms\\\\apps\\\\web\\\\src\")",
+      "Bash(dir /s /b *.jsx *.js *.json)",
+      "mcp__d9983286-fa91-4bb5-a1df-603dd5e02596__generate_image",
+      "mcp__d9983286-fa91-4bb5-a1df-603dd5e02596__job_display",
+      "mcp__d9983286-fa91-4bb5-a1df-603dd5e02596__show_generations",
+      "mcp__Claude_Preview__preview_start",
+      "Bash(npm install *)",
+      "Bash(mkdir -p \"E:/Rssfms/.github/workflows\" \"E:/Rssfms/deploy\")",
+      "Bash(gh auth *)",
+      "Bash(git add *)"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+.DS_Store
+Thumbs.db
+.vite/
+
+# PocketBase runtime data (contains local DB state, not source)
+apps/pocketbase/pb_data/
+
+# Miscellaneous export/reference clutter, not part of the source
+app.tar.gz
+*.zip
+screencapture-*.png
+New folder/
+website code/

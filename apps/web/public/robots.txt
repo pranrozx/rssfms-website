@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rssfms.com/sitemap.xml

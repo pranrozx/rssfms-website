@@ -1,0 +1,15 @@
+[Unit]
+Description=RSSFMS PocketBase backend
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/var/www/rssfms/apps/pocketbase
+EnvironmentFile=/var/www/rssfms/apps/pocketbase/.env
+ExecStart=/var/www/rssfms/apps/pocketbase/pocketbase serve --http=127.0.0.1:8090 --dir=/var/www/rssfms/apps/pocketbase/pb_data --hooksDir=/var/www/rssfms/apps/pocketbase/pb_hooks --migrationsDir=/var/www/rssfms/apps/pocketbase/pb_migrations --encryptionEnv=PB_ENCRYPTION_KEY
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

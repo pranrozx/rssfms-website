@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Base Shadcn Tokens */
+    --background: 0 0% 100%;
+    --foreground: 215 19% 35%;
+    
+    --primary: 210 74% 17%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 221 83% 53%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --accent: 142 71% 45%;
+    --accent-foreground: 0 0% 100%;
+    
+    --muted: 216 33% 98%;
+    --muted-foreground: 215 19% 35%;
+    
+    --card: 0 0% 100%;
+    --card-foreground: 210 74% 17%;
+    
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 74% 17%;
+    
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 142 71% 45%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --radius: 1rem;
+
+    /* RSSFMS 7-Color Palette */
+    --deep-navy: 210 74% 17%;     /* #0B2A4A */
+    --royal-blue: 226 71% 40%;    /* #1E40AF */
+    --emerald-green: 142 71% 45%; /* #22C55E */
+    --white: 0 0% 100%;           /* #FFFFFF */
+    --light-gray: 216 33% 98%;    /* #F7F9FC */
+    --dark-slate: 215 19% 35%;    /* #475569 */
+    --borders: 220 13% 91%;       /* #E5E7EB */
+
+    /* Admin Specific Tokens */
+    --admin-sidebar: 210 74% 12%;
+    --admin-sidebar-foreground: 0 0% 100%;
+    --admin-bg: 216 33% 96%;
+    --admin-header: 0 0% 100%;
+    --admin-border: 220 13% 91%;
+    --admin-accent: 142 71% 45%;
+
+    /* Typography Defaults */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+  }
+  
+  .dark {
+    --background: 210 74% 17%;
+    --foreground: 0 0% 100%;
+    
+    --primary: 142 71% 45%;
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 221 83% 53%;
+    --secondary-foreground: 0 0% 100%;
+    
+    --accent: 142 71% 45%;
+    --accent-foreground: 0 0% 100%;
+    
+    --muted: 215 19% 35%;
+    --muted-foreground: 216 33% 98%;
+    
+    --card: 215 19% 35%;
+    --card-foreground: 0 0% 100%;
+    
+    --popover: 215 19% 35%;
+    --popover-foreground: 0 0% 100%;
+    
+    --border: 215 19% 35%;
+    --input: 215 19% 35%;
+    --ring: 142 71% 45%;
+
+    --deep-navy: 210 74% 17%;
+    --royal-blue: 226 71% 40%;
+    --emerald-green: 142 71% 45%;
+    --white: 210 74% 10%; 
+    --light-gray: 210 74% 14%;
+    --dark-slate: 216 33% 90%;
+    --borders: 215 19% 35%;
+
+    --admin-sidebar: 210 74% 8%;
+    --admin-sidebar-foreground: 0 0% 100%;
+    --admin-bg: 210 74% 12%;
+    --admin-header: 210 74% 14%;
+    --admin-border: 215 19% 25%;
+    --admin-accent: 142 71% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  
+  h1 { @apply text-4xl md:text-5xl lg:text-[48px] leading-[1.2]; }
+  h2 { @apply text-3xl md:text-4xl lg:text-[40px] leading-tight; }
+  h3 { @apply text-2xl md:text-3xl leading-snug; }
+  h4 { @apply text-xl md:text-2xl leading-snug; }
+  
+  p {
+    @apply leading-relaxed;
+    max-width: 65ch;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .container-custom {
+    @apply max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .section-spacing {
+    @apply py-[80px];
+  }
+
+  .card-premium {
+    @apply bg-[hsl(var(--white))] rounded-[16px] border border-[hsl(var(--borders))] p-[24px];
+    box-shadow: 0 4px 12px rgba(11, 42, 74, 0.08);
+  }
+  
+  .hover-lift {
+    @apply transition-all duration-300 ease-in-out hover:-translate-y-1 hover:shadow-lg;
+  }
+  
+  /* Admin Utilities */
+  .admin-input {
+    @apply w-full border border-[hsl(var(--admin-border))] rounded-md px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-[hsl(var(--admin-accent))] bg-transparent;
+  }
+  
+  .admin-label {
+    @apply block text-sm font-medium mb-1 text-[hsl(var(--foreground))];
+  }
+
+  .admin-btn {
+    @apply inline-flex items-center justify-center px-4 py-2 text-sm font-medium rounded-md transition-colors focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+  
+  .admin-btn-primary {
+    @apply bg-[hsl(var(--admin-accent))] text-white hover:brightness-110 focus:ring-[hsl(var(--admin-accent))];
+  }
+
+  .admin-btn-secondary {
+    @apply bg-[hsl(var(--admin-border))] text-[hsl(var(--foreground))] hover:brightness-95 focus:ring-[hsl(var(--admin-border))];
+  }
+}
