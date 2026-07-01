@@ -17,7 +17,9 @@
       "Bash(gh repo *)",
       "Bash(git commit *)",
       "Bash(git push *)",
-      "Bash(curl -I https://rssfms.com/)"
+      "Bash(curl -I https://rssfms.com/)",
+      "Bash(rm -rf \"E:/Rssfms/apps/web/src/pages/admin\" \"E:/Rssfms/apps/web/src/components/admin\" \"E:/Rssfms/apps/web/src/contexts/AdminAuthContext.jsx\")",
+      "Bash(npm run *)"
     ]
   }
 }
