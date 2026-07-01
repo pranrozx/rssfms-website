@@ -43,7 +43,7 @@ function ContactPage() {
         <meta name="viewport" content={metaTags.viewport} />
 
         <script type="application/ld+json">
-          {JSON.stringify(contactPointSchema('customer support', '+1-555-123-4567', 'info@rssfms.com'))}
+          {JSON.stringify(contactPointSchema('customer support', '+91-9652097695', 'support@rssfms.com'))}
         </script>
       </Helmet>
 
@@ -104,9 +104,8 @@ function ContactPage() {
                       <Phone className="w-6 h-6 text-[hsl(var(--secondary))]" />
                     </div>
                     <div>
-                      <h3 className="font-semibold mb-1 text-lg">Phone Numbers</h3>
-                      <p className="text-muted-foreground">+1 (555) 123-4567</p>
-                      <p className="text-muted-foreground">+1 (555) 123-4568</p>
+                      <h3 className="font-semibold mb-1 text-lg">Phone Number</h3>
+                      <p className="text-muted-foreground">+91 9652097695</p>
                     </div>
                   </div>
 
@@ -115,8 +114,7 @@ function ContactPage() {
                       <Mail className="w-6 h-6 text-[hsl(var(--secondary))]" />
                     </div>
                     <div>
-                      <h3 className="font-semibold mb-1 text-lg">Email Addresses</h3>
-                      <p className="text-muted-foreground">info@rssfms.com</p>
+                      <h3 className="font-semibold mb-1 text-lg">Email Address</h3>
                       <p className="text-muted-foreground">support@rssfms.com</p>
                     </div>
                   </div>
@@ -141,7 +139,7 @@ function ContactPage() {
                   For severe facility breakdowns, critical security threats, or rapid-response requirement, our emergency incident team is available 24/7.
                 </p>
                 <div className="inline-block bg-[hsl(var(--secondary))] text-white font-bold px-6 py-3 rounded-xl shadow-inner">
-                  Hotline: +1 (555) 999-0000
+                  Hotline: +91 9652097695
                 </div>
               </div>
             </div>

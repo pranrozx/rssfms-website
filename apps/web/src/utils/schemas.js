@@ -7,9 +7,9 @@ export const organizationSchema = () => ({
   "logo": "https://rssfms.com/logo.png",
   "contactPoint": {
     "@type": "ContactPoint",
-    "telephone": "+1-555-123-4567",
+    "telephone": "+91-9652097695",
     "contactType": "customer service",
-    "email": "info@rssfms.com",
+    "email": "support@rssfms.com",
     "areaServed": "Hyderabad",
     "availableLanguage": ["English", "Hindi", "Telugu"]
   },
@@ -27,7 +27,7 @@ export const localBusinessSchema = (serviceArea = 'Hyderabad') => ({
   "image": "https://d8j0ntlcm91z4.cloudfront.net/user_3Fl3uWCT0cSoSrdBfnnTQlH9mYj/hf_20260630_130918_938d232b-bc98-458a-8633-5d1ce3b01487.png",
   "@id": "https://rssfms.com",
   "url": "https://rssfms.com",
-  "telephone": "+1-555-123-4567",
+  "telephone": "+91-9652097695",
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "123 Business Park, Suite 400",

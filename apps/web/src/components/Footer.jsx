@@ -92,11 +92,11 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-4">
                 <Phone className="w-5 h-5 flex-shrink-0 text-white" />
-                <span className="text-white/80">+1 (555) 123-4567</span>
+                <span className="text-white/80">+91 9652097695</span>
               </li>
               <li className="flex items-center gap-4">
                 <Mail className="w-5 h-5 flex-shrink-0 text-white" />
-                <span className="text-white/80">info@rssfms.com</span>
+                <span className="text-white/80">support@rssfms.com</span>
               </li>
             </ul>
           </div>

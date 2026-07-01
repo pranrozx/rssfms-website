@@ -13,6 +13,7 @@ import {
 } from '@/components/ui/select';
 import { toast } from 'sonner';
 import { Send } from 'lucide-react';
+import pocketbaseClient from '@/lib/pocketbaseClient';
 
 const services = [
   'Housekeeping Services',
@@ -38,22 +39,25 @@ function ContactForm() {
 
   const onSubmit = async (data) => {
     setIsSubmitting(true);
-    
+
     try {
       const formData = {
-        ...data,
+        name: data.name,
+        company: data.company,
+        email: data.email,
+        phone: data.phone,
+        service: data.service,
+        message: data.message,
         timestamp: new Date().toISOString(),
       };
-      
-      const existingData = JSON.parse(localStorage.getItem('rssfms_contacts') || '[]');
-      existingData.push(formData);
-      localStorage.setItem('rssfms_contacts', JSON.stringify(existingData));
-      
-      await new Promise(resolve => setTimeout(resolve, 1000));
-      
+
+      // Send to PocketBase
+      await pocketbaseClient.collection('contact_submissions').create(formData);
+
       toast.success('Message sent successfully. We will contact you soon.');
       reset();
     } catch (error) {
+      console.error('Error submitting form:', error);
       toast.error('Failed to send message. Please try again.');
     } finally {
       setIsSubmitting(false);
@@ -101,7 +105,7 @@ function ContactForm() {
                 message: 'Invalid phone number',
               },
             })}
-            placeholder="+1 (555) 000-0000"
+            placeholder="+91 9652097695"
             className="mt-1.5 text-foreground"
           />
           {errors.phone && (

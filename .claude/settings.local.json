@@ -11,7 +11,13 @@
       "Bash(npm install *)",
       "Bash(mkdir -p \"E:/Rssfms/.github/workflows\" \"E:/Rssfms/deploy\")",
       "Bash(gh auth *)",
-      "Bash(git add *)"
+      "Bash(git add *)",
+      "Bash(git config *)",
+      "Bash(git commit -m ' *)",
+      "Bash(gh repo *)",
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(curl -I https://rssfms.com/)"
     ]
   }
 }

@@ -4,7 +4,7 @@ import { motion } from 'framer-motion';
 
 function FloatingWhatsApp() {
   const handleClick = () => {
-    const phoneNumber = '1234567890';
+    const phoneNumber = '919652097695';
     const message = 'Hello, I would like to inquire about your facility management services.';
     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
