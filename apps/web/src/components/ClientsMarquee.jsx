@@ -17,7 +17,7 @@ export default function ClientsMarquee() {
 
   return (
     <section className="py-10 bg-[hsl(var(--light-gray))] border-y border-[hsl(var(--borders))]">
-      <div className="container-custom mb-6 text-center">
+      <div className="w-full mb-6 text-center">
         <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[hsl(var(--dark-slate))]/50">
           Our Trusted Clients
         </p>
@@ -32,12 +32,12 @@ export default function ClientsMarquee() {
           {logos.map((client, i) => (
             <div
               key={i}
-              className="flex items-center justify-center w-[180px] h-[80px] shrink-0 grayscale hover:grayscale-0 opacity-60 hover:opacity-100 transition-all duration-300"
+              className="flex items-center justify-center w-[216px] h-[96px] shrink-0 grayscale hover:grayscale-0 opacity-60 hover:opacity-100 transition-all duration-300"
             >
               <img
                 src={client.src}
                 alt={client.alt}
-                className="max-h-[72px] max-w-[150px] w-auto h-auto object-contain"
+                className="max-h-[86px] max-w-[180px] w-auto h-auto object-contain"
                 loading="lazy"
               />
             </div>
