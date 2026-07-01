@@ -16,31 +16,28 @@ export default function ClientsMarquee() {
   const logos = [...clients, ...clients];
 
   return (
-    <section className="py-14 bg-[hsl(var(--white))] border-y border-[hsl(var(--borders))]">
-      <div className="container-custom mb-8 text-center">
-        <p className="text-[13px] font-semibold uppercase tracking-[0.15em] text-[hsl(var(--dark-slate))]/60 mb-2">
+    <section className="py-10 bg-[hsl(var(--light-gray))] border-y border-[hsl(var(--borders))]">
+      <div className="container-custom mb-6 text-center">
+        <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[hsl(var(--dark-slate))]/50">
           Our Trusted Clients
         </p>
-        <h2 className="text-[28px] md:text-[32px] font-['Poppins'] font-bold text-[hsl(var(--deep-navy))]">
-          Trusted by Leading Organisations
-        </h2>
       </div>
 
       <div className="overflow-hidden relative">
         {/* Fade edges */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 w-24 z-10 bg-gradient-to-r from-white to-transparent" />
-        <div className="pointer-events-none absolute inset-y-0 right-0 w-24 z-10 bg-gradient-to-l from-white to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 left-0 w-28 z-10 bg-gradient-to-r from-[hsl(var(--light-gray))] to-transparent" />
+        <div className="pointer-events-none absolute inset-y-0 right-0 w-28 z-10 bg-gradient-to-l from-[hsl(var(--light-gray))] to-transparent" />
 
-        <div className="flex w-max animate-marquee gap-12 items-center">
+        <div className="flex w-max animate-marquee gap-20 items-center px-10">
           {logos.map((client, i) => (
             <div
               key={i}
-              className="flex items-center justify-center w-[140px] h-[70px] shrink-0 grayscale hover:grayscale-0 opacity-70 hover:opacity-100 transition-all duration-300"
+              className="flex items-center justify-center w-[180px] h-[80px] shrink-0 grayscale hover:grayscale-0 opacity-60 hover:opacity-100 transition-all duration-300"
             >
               <img
                 src={client.src}
                 alt={client.alt}
-                className="max-h-[56px] max-w-[120px] w-auto h-auto object-contain"
+                className="max-h-[72px] max-w-[150px] w-auto h-auto object-contain"
                 loading="lazy"
               />
             </div>
