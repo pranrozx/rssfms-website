@@ -14,8 +14,6 @@ import {
 import { toast } from 'sonner';
 import { Send } from 'lucide-react';
 
-const WEB3FORMS_KEY = 'c678e2ec-5652-4203-b58c-061821fcfdce';
-
 const services = [
   'Housekeeping Services',
   'Security Services',
@@ -42,21 +40,17 @@ function ContactForm() {
     setIsSubmitting(true);
 
     try {
-      const payload = {
-        access_key: WEB3FORMS_KEY,
-        subject: `New enquiry from ${data.name}${data.company ? ` (${data.company})` : ''}`,
-        name: data.name,
-        company: data.company,
-        email: data.email,
-        phone: data.phone,
-        service: data.service || 'Not specified',
-        message: data.message,
-      };
-
-      const res = await fetch('https://api.web3forms.com/submit', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload),
+        body: JSON.stringify({
+          name: data.name,
+          company: data.company,
+          email: data.email,
+          phone: data.phone,
+          service: data.service,
+          message: data.message,
+        }),
       });
 
       const result = await res.json();
@@ -65,7 +59,7 @@ function ContactForm() {
         toast.success('Message sent successfully. We will contact you soon.');
         reset();
       } else {
-        throw new Error(result.message || 'Submission failed');
+        throw new Error(result.error || 'Submission failed');
       }
     } catch (error) {
       console.error('Error submitting form:', error);
