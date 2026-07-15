@@ -13,7 +13,8 @@ import {
 } from '@/components/ui/select';
 import { toast } from 'sonner';
 import { Send } from 'lucide-react';
-import pocketbaseClient from '@/lib/pocketbaseClient';
+
+const WEB3FORMS_KEY = 'c678e2ec-5652-4203-b58c-061821fcfdce';
 
 const services = [
   'Housekeeping Services',
@@ -41,21 +42,31 @@ function ContactForm() {
     setIsSubmitting(true);
 
     try {
-      const formData = {
+      const payload = {
+        access_key: WEB3FORMS_KEY,
+        subject: `New enquiry from ${data.name}${data.company ? ` (${data.company})` : ''}`,
         name: data.name,
         company: data.company,
         email: data.email,
         phone: data.phone,
-        service: data.service,
+        service: data.service || 'Not specified',
         message: data.message,
-        timestamp: new Date().toISOString(),
       };
 
-      // Send to PocketBase
-      await pocketbaseClient.collection('contact_submissions').create(formData);
+      const res = await fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      });
 
-      toast.success('Message sent successfully. We will contact you soon.');
-      reset();
+      const result = await res.json();
+
+      if (result.success) {
+        toast.success('Message sent successfully. We will contact you soon.');
+        reset();
+      } else {
+        throw new Error(result.message || 'Submission failed');
+      }
     } catch (error) {
       console.error('Error submitting form:', error);
       toast.error('Failed to send message. Please try again.');
